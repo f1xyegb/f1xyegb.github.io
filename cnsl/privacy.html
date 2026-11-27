@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cnsl — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 48px 20px 96px; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; color: #111; background: #fff; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 24px; }
+  h2 { font-size: 22px; margin: 40px 0 12px; }
+  h3 { font-size: 17px; margin: 24px 0 6px; }
+  p { margin: 0 0 12px; }
+  .meta { color: #6e6e73; font-size: 15px; margin: 0 0 4px; }
+  hr { border: 0; border-top: 1px solid #d2d2d7; margin: 32px 0; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  @media (prefers-color-scheme: dark) { body { color: #f5f5f7; background: #000; } .meta { color: #98989d; } hr { border-color: #3a3a3c; } }
+</style>
+</head>
+<body><main>
+<h1>cnsl Privacy Policy</h1>
+<p class="meta">Effective date: 27 November 2026</p>
+<p class="meta">Developer: Mykyta Ovsiannikov</p>
+<p class="meta">Contact: f1xyegb@gmail.com</p>
+<hr>
+<p><strong>In short: your projects, prompts, code and your agents&#x27; answers travel only between your computer and your iPhone, encrypted end to end. Our servers pass on encrypted data they cannot read.</strong> There are no accounts, no analytics, no ads and no tracking.</p>
+<h3>1. How cnsl works</h3>
+<p>cnsl connects to cnsl-bridge, a program you install on your own computer. The bridge reads the state of your Claude Code agents there and sends it to your iPhone; your answers and messages go back the same way. Everything you see in cnsl comes from your computer and is kept on your iPhone, inside the app&#x27;s protected container.</p>
+<h3>2. Encryption</h3>
+<p>The connection between your computer and your iPhone is encrypted end to end with the Noise protocol. The keys are created on your computer and on your iPhone and never leave them. Both sides check each other&#x27;s key on every connection, so a server in the middle cannot pretend to be either of them. At home, on the same network, the connection goes directly and does not pass through our servers.</p>
+<p>Before anything is sent, the bridge cuts keys, passwords and tokens out of your agents&#x27; output, so they never reach the iPhone.</p>
+<h3>3. Our servers</h3>
+<p>The studio runs two servers. Neither can read what you send through it.</p>
+<ul>
+<li><strong>Notification gateway</strong> — used by everyone who allows notifications. It passes notifications to Apple Push Notification service (APNs). It sees the device token, the time, the kind of event (question, task, summary, Live Activity update), the size of the encrypted message, opaque identifiers of the computer, agent, question or task, and the numbers shown on the Lock Screen. The text of questions and answers, agent names, prompts and files are encrypted with your iPhone&#x27;s key and only your iPhone can open them. The gateway does not store device tokens or content.</li>
+<li><strong>Relay</strong> — used only with cnsl Pro, to reach your computer from anywhere. It sees the IP addresses of your computer and iPhone while they are connected, the time and size of encrypted messages, an identifier of your computer and the subscription it checks for Pro. It stores no messages.</li>
+</ul>
+<p>Both servers log only time, size and a status code. IP addresses, identifiers and content are not written to logs.</p>
+<h3>4. Lock Screen and Live Activity</h3>
+<p>By default the Lock Screen, the Live Activity and widgets show only numbers: how many agents are working and how many questions are waiting. Live Activity updates reach Apple unencrypted, which is why names stay off it. If you turn on Names and Questions in cnsl Settings, agent names, the text of the main question and its answer choices are sent through our gateway and Apple without end-to-end encryption, so they can appear there.</p>
+<h3>5. cnsl Pro</h3>
+<p>The subscription is bought and managed by Apple; we never see your Apple Account, name, e-mail or payment details. To let you in, the relay checks the signed purchase your iPhone shows it and receives renewal, expiry and refund notices from the App Store. It keeps a pseudonymous record of the subscription — a one-way code instead of its identifier, the product, the expiry date and, after a refund, the refund date — that cannot be linked to you. You can ask us to delete it by e-mail; after that cnsl simply activates the purchase again.</p>
+<h3>6. What we don&#x27;t do</h3>
+<ul>
+<li>No analytics, tracking, advertising identifiers, or third-party SDKs.</li>
+<li>No accounts: cnsl Pro is tied to your Apple Account through the App Store.</li>
+<li>We never sell or share data.</li>
+</ul>
+<h3>7. Permissions</h3>
+<ul>
+<li><strong>Local network</strong> — to find your computer on the same Wi‑Fi.</li>
+<li><strong>Camera</strong> — only to scan the pairing code. The image is read on the iPhone and not saved.</li>
+<li><strong>Face ID</strong> — to confirm it&#x27;s you before allowing a risky command. Apple handles Face ID; cnsl never receives your face data.</li>
+<li><strong>Notifications</strong> — for questions, finished tasks and the Live Activity. You can turn them off in iOS Settings → Notifications → cnsl.</li>
+</ul>
+<h3>8. On your computer</h3>
+<p>The bridge keeps a log of what it sent to your iPhone in <code>~/.cnsl/audit</code> on your computer, for 7 days, so you can check it with <code>cnsl-bridge audit</code>. It never leaves your computer. If you chat with Claude through the API, your API key stays on your computer.</p>
+<h3>9. Your own server</h3>
+<p>If you connect through a relay on your own server, your data goes through a machine you control. We have no access to it. Notifications still go through our gateway as described in section 3.</p>
+<h3>10. Backups</h3>
+<p>If iPhone backup (iCloud or computer) is enabled, app data may be included in your backup. This is an Apple system feature governed by Apple&#x27;s privacy policy; the developer has no access to it.</p>
+<h3>11. Deleting your data</h3>
+<p>Delete the app and its data on the iPhone is removed with it. Remove the bridge from your computer to delete what it keeps there. We hold no copy of your content, so no deletion request is needed; for the subscription record see section 5.</p>
+<h3>12. Children</h3>
+<p>The app is not directed at children.</p>
+<h3>13. Changes</h3>
+<p>When this policy changes we will update the date at the top. Material changes will be noted in the App Store release notes.</p>
+<h3>14. Trademarks</h3>
+<p>Claude and Claude Code are trademarks of Anthropic PBC. cnsl is an independent app; it is not affiliated with, endorsed or sponsored by Anthropic.</p>
+<h3>15. Contact</h3>
+<p>Privacy questions: f1xyegb@gmail.com.</p>
+</main></body>
+</html>

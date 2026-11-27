@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cnsl — Support</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 48px 20px 96px; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; color: #111; background: #fff; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 28px; line-height: 1.2; letter-spacing: -0.01em; margin: 0 0 24px; }
+  h2 { font-size: 22px; margin: 40px 0 12px; }
+  h3 { font-size: 17px; margin: 24px 0 6px; }
+  p { margin: 0 0 12px; }
+  .meta { color: #6e6e73; font-size: 15px; margin: 0 0 4px; }
+  hr { border: 0; border-top: 1px solid #d2d2d7; margin: 32px 0; }
+  ul { padding-left: 22px; margin: 0 0 12px; }
+  @media (prefers-color-scheme: dark) { body { color: #f5f5f7; background: #000; } .meta { color: #98989d; } hr { border-color: #3a3a3c; } }
+</style>
+</head>
+<body><main>
+<h1>cnsl</h1>
+<p>A console on your iPhone for the Claude Code agents running on your computer: see who is working, answer their questions, write to them and follow a task to the end.</p>
+<hr>
+<h2>Support</h2>
+<p>Questions, bugs or ideas: <a href="mailto:f1xyegb@gmail.com">f1xyegb@gmail.com</a>. We usually reply within two days.</p>
+<h3>Getting started</h3>
+<p>cnsl talks to a small program on your computer, cnsl-bridge. Open Connect in cnsl, copy the setup prompt and give it to Claude Code on your computer: it installs the bridge and shows a pairing code. Scan the code with your iPhone and your agents appear in Team.</p>
+<h3>Three ways to connect</h3>
+<ul>
+<li><strong>At home</strong>, on the same Wi‑Fi as your computer. Free.</li>
+<li><strong>Through your own server.</strong> The setup prompt also installs the relay on a server you rent. Free, and it works from anywhere.</li>
+<li><strong>From anywhere with cnsl Pro</strong>, through the cnsl relay. No server of your own.</li>
+</ul>
+<p>Notifications, the Live Activity and widgets work everywhere without Pro.</p>
+<h3>cnsl Pro</h3>
+<p>cnsl Pro lets you answer, write and stop agents when you are away from home, through the cnsl relay. It is an auto-renewable subscription: $4.99 a month or $49.99 a year, or the equivalent price in your country. It renews unless you cancel at least 24 hours before the end of the period. To manage or cancel it, open iPhone Settings → your name → Subscriptions. On a new iPhone, open Settings in cnsl and tap Restore Purchases.</p>
+<p>When Pro ends nothing is deleted: at home everything works as before, and renewing brings back remote access without pairing again.</p>
+<h3>The connection is lost</h3>
+<p>Make sure the computer is awake and the bridge is running. Answers you send while offline wait in a queue and go out as soon as the connection is back. If the agent already got an answer on the computer, the queued one is dropped.</p>
+<h3>Remove a device</h3>
+<p>Run <code>cnsl-bridge devices</code> on your computer to see every paired iPhone, and <code>cnsl-bridge revoke</code> to remove one. A removed iPhone is disconnected at once.</p>
+<h3>Check what left your computer</h3>
+<p>Run <code>cnsl-bridge audit</code> on your computer to read everything the bridge sent to your iPhone over the last 7 days, word for word, with keys and passwords already cut out.</p>
+<hr>
+<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
+</main></body>
+</html>
